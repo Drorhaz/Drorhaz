@@ -6,7 +6,7 @@ I build tools that measure how people's movement and perception reorganize, usin
 
 | Project | What it does |
 |---|---|
-| [**bodyshift**](https://github.com/Drorhaz/bodyshift) | Measures how each person's whole-body coordination shifts from their own baseline: VAF, jcvPCA, participation ratio and a personal noise floor. |
+| [**bodyshift**](https://github.com/Drorhaz/bodyshift) | Per-person change in joint coordination strategy from motion capture, measured with JcvPCA against a same-day natural-variability floor. |
 | [**lizard-tracking**](https://github.com/Drorhaz/lizard-tracking) | Real-time YOLOv11 head detection and trajectory analysis on thermal and visible video. |
 | [**Muse-S-EEG-prep**](https://github.com/Drorhaz/Muse-S-EEG-prep) | Modular EEG preprocessing: filtering, artifact annotation, ICA cleanup, band power. |
 
