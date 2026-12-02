@@ -1,10 +1,15 @@
-- 👋 Hi, I’m @Drorhaz
-- 👀 I’m interested in ML, DL & AI application 
-- 🌱 I’m currently learning Deep Learning Specialization - https://www.coursera.org/specializations/deep-learning
-- 💞️ I’m looking to collaborate in any ML/DL project with real-world goals and data-sets
-- 📫 How to reach me drorkaza@gmail.com
+### Dror Hazan
 
-<!---
-Drorhaz/Drorhaz is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+M.Sc. in Cognitive Neuroscience, Tel Aviv University · 9 years building and field-testing autonomous-vehicle sensing at Mobileye (Israel, South Korea, France).
+
+I build tools that measure how people's movement and perception reorganize, using motion capture, EEG and machine learning.
+
+| Project | What it does |
+|---|---|
+| [**bodyshift**](https://github.com/Drorhaz/bodyshift) | Measures how each person's whole-body coordination shifts from their own baseline: VAF, jcvPCA, participation ratio and a personal noise floor. |
+| [**lizard-tracking**](https://github.com/Drorhaz/lizard-tracking) | Real-time YOLOv11 head detection and trajectory analysis on thermal and visible video. |
+| [**Muse-S-EEG-prep**](https://github.com/Drorhaz/Muse-S-EEG-prep) | Modular EEG preprocessing: filtering, artifact annotation, ICA cleanup, band power. |
+
+**Poster:** Hazan, Friedman & Yovel (2026). *Quantifying changes in coordination strategies during Gaga practice in a blind psilocybin study.* Karniel Computational Motor Control Workshop.
+
+[LinkedIn](https://www.linkedin.com/in/dror-hazan-74510942) · drorkaza@gmail.com
